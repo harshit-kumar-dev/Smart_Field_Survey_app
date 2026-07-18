@@ -1,0 +1,10 @@
+{
+  "name": "Harshit",
+  "email": "harshit.kumar@example.com",
+  "status": "2nd year student",
+  "stats": {
+    "completed": 12,
+    "pending": 3,
+    "total": 15
+  }
+}
