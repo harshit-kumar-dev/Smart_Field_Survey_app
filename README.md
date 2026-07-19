@@ -1,50 +1,105 @@
-# Welcome to your Expo app 👋
+# 🌍 Smart Field Survey App
 
-This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).
+![Expo](https://img.shields.io/badge/Expo-1C1E24?style=for-the-badge&logo=expo&logoColor=white)
+![React Native](https://img.shields.io/badge/React_Native-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Platform](https://img.shields.io/badge/iOS_|_Android-A6C6A0?style=for-the-badge)
 
-## Get started
+A premium, modern React Native application designed for field agents and inspectors to efficiently collect, manage, and review site surveys on the go.
 
-1. Install dependencies
+## ✨ Features
+- **Smart Dashboard:** Personalized greeting, quick action cards, and real-time statistics.
+- **Dynamic Survey Creation:** Form validation, priority assignment, and rich data entry.
+- **Hardware Integration:** Native Camera support for capturing on-site evidence, and GPS Location tracking with precision coordinates.
+- **Device Utilities:** Fetch local contacts, read/write to the system clipboard seamlessly.
+- **Survey Management:** A robust history view with preview modes, editing, and deletion capabilities.
 
+---
+
+## 📊 Entity Relationship Diagram (ERD)
+
+The core data structure powering the application's survey context.
+
+```mermaid
+erDiagram
+    SURVEY ||--o{ PHOTO : captures
+    SURVEY ||--o{ LOCATION : records
+    SURVEY ||--o{ CONTACT : references
+    
+    SURVEY {
+        string id PK
+        string siteName
+        string clientName
+        string description
+        string priority
+        string date
+        string notes
+    }
+    
+    PHOTO {
+        string uri
+        string captureTime
+    }
+    
+    LOCATION {
+        float latitude
+        float longitude
+        float accuracy
+    }
+    
+    CONTACT {
+        string name
+        string number
+    }
+    
+    USER {
+        string id PK
+        string name
+        string email
+        string status
+        int completedSurveys
+    }
+```
+
+---
+
+## 🔄 Application Workflow
+
+A high-level view of how a user interacts with the app to complete a survey lifecycle.
+
+```mermaid
+flowchart TD
+    A([App Launch]) --> B{Dashboard}
+    
+    B -->|Create Survey| C[New Survey Form]
+    B -->|View History| G[Survey History List]
+    
+    C --> D[Capture Evidence: Camera & Location]
+    D --> E[Select Contact / Add Notes]
+    E --> F([Save Survey to Context])
+    
+    F --> B
+    
+    G --> H[Preview Survey Details]
+    H --> I{Actions}
+    
+    I -->|Edit| C
+    I -->|Delete| J([Remove from Context])
+    I -->|Back| G
+```
+
+---
+
+## 🚀 Getting Started
+
+1. **Install dependencies**
    ```bash
    npm install
    ```
 
-2. Start the app
-
+2. **Start the development server**
    ```bash
    npx expo start
    ```
 
-In the output, you'll find options to open the app in a
-
-- [development build](https://docs.expo.dev/develop/development-builds/introduction/)
-- [Android emulator](https://docs.expo.dev/workflow/android-studio-emulator/)
-- [iOS simulator](https://docs.expo.dev/workflow/ios-simulator/)
-- [Expo Go](https://expo.dev/go), a limited sandbox for trying out app development with Expo
-
-You can start developing by editing the files inside the **app** directory. This project uses [file-based routing](https://docs.expo.dev/router/introduction).
-
-## Get a fresh project
-
-When you're ready, run:
-
-```bash
-npm run reset-project
-```
-
-This command will move the starter code to the **app-example** directory and create a blank **app** directory where you can start developing.
-
-## Learn more
-
-To learn more about developing your project with Expo, look at the following resources:
-
-- [Expo documentation](https://docs.expo.dev/): Learn fundamentals, or go into advanced topics with our [guides](https://docs.expo.dev/guides).
-- [Learn Expo tutorial](https://docs.expo.dev/tutorial/introduction/): Follow a step-by-step tutorial where you'll create a project that runs on Android, iOS, and the web.
-
-## Join the community
-
-Join our community of developers creating universal apps.
-
-- [Expo on GitHub](https://github.com/expo/expo): View our open source platform and contribute.
-- [Discord community](https://chat.expo.dev): Chat with Expo users and ask questions.
+3. **Run on your device**
+   Use the [Expo Go](https://expo.dev/go) app to scan the generated QR code, or press `a` for Android Emulator / `i` for iOS Simulator.
