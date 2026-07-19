@@ -1,12 +1,20 @@
-# 🌍 Smart Field Survey App
+<div align="center">
+  <img src="./assets/images/icon.png" alt="Smart Field Survey Logo" width="120" />
+  <h1>Smart Field Survey App</h1>
 
-![Expo](https://img.shields.io/badge/Expo-1C1E24?style=for-the-badge&logo=expo&logoColor=white)
-![React Native](https://img.shields.io/badge/React_Native-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Platform](https://img.shields.io/badge/iOS_|_Android-A6C6A0?style=for-the-badge)
+  <p>
+    <img src="https://img.shields.io/badge/Expo-1C1E24?style=for-the-badge&logo=expo&logoColor=white" />
+    <img src="https://img.shields.io/badge/React_Native-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" />
+    <img src="https://img.shields.io/badge/iOS_|_Android-A6C6A0?style=for-the-badge" />
+  </p>
+</div>
 
-A premium, modern React Native application designed for field agents and inspectors to efficiently collect, manage, and review site surveys on the go.
+The **Smart Field Survey App** is a purpose-built mobile application designed to streamline the workflow of field agents, inspectors, and surveyors. It completely eliminates the need for paper-based data collection by allowing professionals to quickly log site details, capture photographic evidence, record highly accurate GPS coordinates, and attach local contacts—all within a single, unified interface.
 
-## ✨ Features
+---
+
+## Features
+
 - **Smart Dashboard:** Personalized greeting, quick action cards, and real-time statistics.
 - **Dynamic Survey Creation:** Form validation, priority assignment, and rich data entry.
 - **Hardware Integration:** Native Camera support for capturing on-site evidence, and GPS Location tracking with precision coordinates.
@@ -15,7 +23,7 @@ A premium, modern React Native application designed for field agents and inspect
 
 ---
 
-## 📊 Entity Relationship Diagram (ERD)
+## Data Architecture
 
 The core data structure powering the application's survey context.
 
@@ -62,7 +70,7 @@ erDiagram
 
 ---
 
-## 🔄 Application Workflow
+## Application Workflow
 
 A high-level view of how a user interacts with the app to complete a survey lifecycle.
 
@@ -89,7 +97,7 @@ flowchart TD
 
 ---
 
-## 🚀 Getting Started
+## Getting Started
 
 1. **Install dependencies**
    ```bash
@@ -102,4 +110,4 @@ flowchart TD
    ```
 
 3. **Run on your device**
-   Use the [Expo Go](https://expo.dev/go) app to scan the generated QR code, or press `a` for Android Emulator / `i` for iOS Simulator.
+   Use the Expo Go app to scan the generated QR code, or press `a` for Android Emulator / `i` for iOS Simulator.
