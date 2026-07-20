@@ -23,6 +23,21 @@ The **Smart Field Survey App** is a purpose-built mobile application designed to
 
 ---
 
+## Tech Stack
+
+- **Framework:** [React Native](https://reactnative.dev/) with [Expo](https://expo.dev/)
+- **Routing:** [Expo Router](https://docs.expo.dev/router/introduction/) (File-based navigation)
+- **State Management:** React Context API
+- **Native Modules:** 
+  - `expo-camera` (Image capturing)
+  - `expo-location` (GPS tracking)
+  - `expo-contacts` (Device contacts integration)
+  - `expo-clipboard` (Clipboard utilities)
+  - `react-native-maps` (Map visualization)
+- **Styling:** Vanilla StyleSheet with a custom Natural Green Theme
+
+---
+
 ## Data Architecture
 
 The core data structure powering the application's survey context.
