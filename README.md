@@ -27,7 +27,6 @@ The **Smart Field Survey App** is a purpose-built mobile application designed to
 
 - **Framework:** [React Native](https://reactnative.dev/) with [Expo](https://expo.dev/)
 - **Routing:** [Expo Router](https://docs.expo.dev/router/introduction/) (File-based navigation)
-- **State Management:** React Context API
 - **Native Modules:** 
   - `expo-camera` (Image capturing)
   - `expo-location` (GPS tracking)
